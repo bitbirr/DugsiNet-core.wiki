@@ -1,0 +1,3 @@
+- Staff profile creation
+- Leave balance, role assignment, salary structure
+- Freeze/Unfreeze staff status
